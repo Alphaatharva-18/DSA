@@ -1,0 +1,110 @@
+# Largest Rectangle in Histogram
+
+![Difficulty](https://img.shields.io/badge/Difficulty-Hard-red)
+
+## Problem
+
+Given an array of integers `heights` representing the histogram's bar height where the width of each bar is `1`, return *the area of the largest rectangle in the histogram*.
+
+ 
+
+Original
+Java
+ **Example 1:** 
+
+```
+Input: heights = [2,1,5,6,2,3]
+Output: 10
+Explanation: The above is a histogram where width of each bar is 1.
+The largest rectangle is shown in the red area, which has an area = 10 units.
+
+```
+
+ **Example 2:** 
+
+```
+Input: heights = [2,4]
+Output: 4
+
+```
+
+ 
+
+ **Constraints:** 
+
+- `1 <= heights.length <= 105`
+- `0 <= heights[i] <= 104`
+
+## Solution
+
+**Language:** Java  
+**Runtime:** 112 ms (beats 10.51%)  
+**Memory:** 82.3 MB (beats 11.40%)  
+**Submitted:** 2026-12-23T18:35:11.833Z  
+
+```java
+class Solution {
+    public int largestRectangleArea(int[] heights) {
+        
+        Stack <Integer> s = new Stack<> ();
+        int nextSmallerLeft [] = new int [heights.length];
+        int nextSmallerRight [] = new int [heights.length];
+
+        // next left smaller 
+        for(int i =0 ; i< heights.length ; i++)
+        {
+            int currentElement =heights[i]; 
+
+            while (!s.isEmpty() && currentElement <= heights[s.peek()])
+            {
+                s.pop();
+            }
+            if(s.isEmpty())
+            {
+                nextSmallerLeft[i]= -1;
+            }
+            else 
+            {
+                nextSmallerLeft[i] = s.peek() ; 
+            }
+            s.push(i);
+        }
+        s.clear();
+        // next smaller right
+        for(int i=heights.length-1 ; i>=0 ; i--)
+        {
+            int currentElement = heights[i]; 
+
+            while (!s.isEmpty() && currentElement <= heights[s.peek()])
+            {
+                s.pop();
+            }
+            if(s.isEmpty())
+            {
+                nextSmallerRight[i]= heights.length;
+            }
+            else 
+            {
+                nextSmallerRight[i] = s.peek() ; 
+            }
+            s.push(i);
+        }
+        
+        int area [] = new int [heights.length];
+
+        int max =0 ;
+        for (int i=0 ; i<heights.length ; i++)
+        {
+            int width = nextSmallerRight[i] - nextSmallerLeft[i] - 1 ;
+            area[i] = heights[i] * width;
+            max = Math.max(area[i],max);
+        }
+
+        return max;
+    }
+}
+```
+
+---
+
+[View on LeetCode](https://leetcode.com/problems/largest-rectangle-in-histogram/)
