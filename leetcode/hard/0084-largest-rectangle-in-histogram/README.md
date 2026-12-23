@@ -38,9 +38,9 @@ Output: 4
 ## Solution
 
 **Language:** Java  
-**Runtime:** 112 ms (beats 10.51%)  
-**Memory:** 82.3 MB (beats 11.40%)  
-**Submitted:** 2026-12-23T18:35:11.833Z  
+**Runtime:** 108 ms (beats 20.57%)  
+**Memory:** 77.1 MB (beats 71.47%)  
+**Submitted:** 2026-12-23T18:37:48.711Z  
 
 ```java
 class Solution {
@@ -90,14 +90,14 @@ class Solution {
             s.push(i);
         }
         
-        int area [] = new int [heights.length];
+        //int area [] = new int [heights.length];
 
         int max =0 ;
         for (int i=0 ; i<heights.length ; i++)
         {
             int width = nextSmallerRight[i] - nextSmallerLeft[i] - 1 ;
-            area[i] = heights[i] * width;
-            max = Math.max(area[i],max);
+            int area = heights[i] * width;
+            max = Math.max(area, max);
         }
 
         return max;
