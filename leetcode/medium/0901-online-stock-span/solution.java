@@ -27,7 +27,6 @@ class StockSpanner {
             span = i-s.peek();
         }
         s.push(i);
-        i++;
         return (span);
     }
     
