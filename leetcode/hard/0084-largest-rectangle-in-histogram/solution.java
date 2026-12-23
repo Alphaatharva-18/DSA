@@ -45,14 +45,14 @@ class Solution {
             s.push(i);
         }
         
-        int area [] = new int [heights.length];
+        //int area [] = new int [heights.length];
 
         int max =0 ;
         for (int i=0 ; i<heights.length ; i++)
         {
             int width = nextSmallerRight[i] - nextSmallerLeft[i] - 1 ;
-            area[i] = heights[i] * width;
-            max = Math.max(area[i],max);
+            int area = heights[i] * width;
+            max = Math.max(area, max);
         }
 
         return max;
