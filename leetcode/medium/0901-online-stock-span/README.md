@@ -49,51 +49,36 @@ stockSpanner.next(85); // return 6
 ## Solution
 
 **Language:** Java  
-**Runtime:** 38 ms (beats 18.57%)  
-**Memory:** 66.6 MB (beats 5.83%)  
-**Submitted:** 2026-12-23T09:35:26.310Z  
+**Runtime:** 575 ms (beats 5.36%)  
+**Memory:** 52.6 MB (beats 96.30%)  
+**Submitted:** 2026-12-23T09:37:43.571Z  
 
 ```java
 class StockSpanner {
 
-    Stack <Integer> s ;
-    ArrayList <Integer> list;
-    int i ;
+    ArrayList<Integer> arr;
+
     public StockSpanner() {
-    s=new Stack<>();
-    list = new ArrayList<>();
-    i=0;  
+        arr = new ArrayList<>();
     }
-    
+
     public int next(int price) {
-        list.add(price);
-        int span ; 
 
-        while(!s.isEmpty()&& price >= list.get(s.peek()))
-        {
-            s.pop();
+        arr.add(price);
+        int span = 0;
+
+        for (int i = arr.size() - 1; i >= 0; i--) {
+
+            if (arr.get(i) <= price) {
+                span++;
+            } else {
+                break;
+            }
         }
 
-        if(s.isEmpty())
-        {
-            span=i+1;
-        }
-        else 
-        {
-            span = i-s.peek();
-        }
-        s.push(i);
-        i++;
-        return (span);
+        return span;
     }
-    
 }
-
-/**
- * Your StockSpanner object will be instantiated and called as such:
- * StockSpanner obj = new StockSpanner();
- * int param_1 = obj.next(price);
- */
 ```
 
 ---
