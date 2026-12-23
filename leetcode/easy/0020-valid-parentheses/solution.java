@@ -22,6 +22,10 @@ class Solution {
             {
                 c.pop();
             }
+            else 
+            {
+                return false ; 
+            }
         }
         }
         if(c.isEmpty())
