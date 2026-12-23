@@ -56,9 +56,9 @@ Java
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42 MB  
-**Submitted:** 2026-12-23T16:19:09.681Z  
+**Runtime:** 4 ms (beats 55.85%)  
+**Memory:** 43.5 MB (beats 5.81%)  
+**Submitted:** 2026-12-23T16:19:16.471Z  
 
 ```java
 class Solution {
@@ -84,6 +84,10 @@ class Solution {
                s.charAt(i)==']'&& c.peek()== '[')
             {
                 c.pop();
+            }
+            else 
+            {
+                return false ; 
             }
         }
         }
