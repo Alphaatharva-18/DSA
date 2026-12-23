@@ -49,9 +49,9 @@ stockSpanner.next(85); // return 6
 ## Solution
 
 **Language:** Java  
-**Runtime:** 37 ms (beats 23.41%)  
-**Memory:** 66.6 MB (beats 5.83%)  
-**Submitted:** 2026-12-23T09:38:45.288Z  
+**Runtime:** 0 ms  
+**Memory:** 41.6 MB  
+**Submitted:** 2026-12-23T09:38:38.651Z  
 
 ```java
 class StockSpanner {
@@ -83,7 +83,6 @@ class StockSpanner {
             span = i-s.peek();
         }
         s.push(i);
-        i++;
         return (span);
     }
     
