@@ -31,9 +31,9 @@ Explanation:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 1.1 s  
+**Runtime:** 1.05 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T10:23:47.637Z  
+**Submitted:** 2026-12-25T10:28:45.078Z  
 
 ```java
 /* Structure of Linked List Node
@@ -56,7 +56,7 @@ class Solution {
         
         while(curr != null)
         {
-            next = curr.next ; 
+           next = curr.next ; 
             curr.next = prev ;
             prev = curr;
             curr = next ; 
