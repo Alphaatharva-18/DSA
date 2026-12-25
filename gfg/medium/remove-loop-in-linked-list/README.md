@@ -34,7 +34,7 @@ Explanation: The linked list contains a loop that begins at node x = 1. After re
 **Language:** Java  
 **Runtime:** 0.2 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-25T18:05:39.081Z  
+**Submitted:** 2026-12-25T18:05:59.599Z  
 
 ```java
 /* Structure of Linked List Node
@@ -70,11 +70,11 @@ class Solution {
        }
        
        slow=head ; 
-      // Node prev=null; 
+      Node prev=null; 
        
        while(slow!=fast)
        {
-           //prev = fast;
+           prev = fast;
            slow=slow.next;
            fast=fast.next;
        }
