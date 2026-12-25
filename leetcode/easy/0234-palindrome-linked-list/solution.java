@@ -27,9 +27,9 @@ class Solution {
 
     public boolean isPalindrome(ListNode head)
      {
-    ListNode temp = midFinder(head);
+   // ListNode temp = midFinder(head);
 
-     ListNode curr = temp ; 
+     ListNode curr = midFinder(head); ; 
      ListNode prev = null;
      ListNode next = null;
 
