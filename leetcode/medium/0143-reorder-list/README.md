@@ -49,8 +49,8 @@ Output: [1,5,2,4,3]
 
 **Language:** Java  
 **Runtime:** 2 ms (beats 94.56%)  
-**Memory:** 48.8 MB (beats 36.60%)  
-**Submitted:** 2026-12-25T18:36:52.614Z  
+**Memory:** 48.5 MB (beats 90.17%)  
+**Submitted:** 2026-12-25T18:41:55.669Z  
 
 ```java
 /**
