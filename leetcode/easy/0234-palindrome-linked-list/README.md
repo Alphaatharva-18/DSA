@@ -39,8 +39,8 @@ Output: false
 
 **Language:** Java  
 **Runtime:** 5 ms (beats 47.38%)  
-**Memory:** 94.1 MB (beats 43.64%)  
-**Submitted:** 2026-12-25T11:55:33.161Z  
+**Memory:** 94 MB (beats 52.59%)  
+**Submitted:** 2026-12-25T11:56:09.630Z  
 
 ```java
 /**
@@ -72,9 +72,9 @@ class Solution {
 
     public boolean isPalindrome(ListNode head)
      {
-    ListNode temp = midFinder(head);
+   // ListNode temp = midFinder(head);
 
-     ListNode curr = temp ; 
+     ListNode curr = midFinder(head); ; 
      ListNode prev = null;
      ListNode next = null;
 
