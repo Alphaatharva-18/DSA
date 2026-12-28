@@ -51,9 +51,9 @@ Output: false
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 41.3 MB  
-**Submitted:** 2026-12-28T17:41:33.204Z  
+**Runtime:** 2 ms (beats 59.65%)  
+**Memory:** 42.1 MB (beats 58.77%)  
+**Submitted:** 2026-12-28T17:41:39.497Z  
 
 ```java
 class Solution {
@@ -64,6 +64,10 @@ class Solution {
         return true;
     }
 
+    if(n <= 0)
+    {
+    return false;
+    }
     int a= n/2;
 
     if(n%2==0)
