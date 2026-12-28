@@ -6,6 +6,10 @@ class Solution {
         return true;
     }
 
+    if(n <= 0)
+    {
+    return false;
+    }
     int a= n/2;
 
     if(n%2==0)
